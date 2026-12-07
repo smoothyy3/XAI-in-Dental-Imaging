@@ -4,15 +4,15 @@ type: software
 title: "XAI in Dental Imaging"
 abstract: "Explainable artificial intelligence (XAI) methods and analysis applied to dental imaging."
 authors:
-- family-names: "Möbes"
-given-names: "Jonas"
-orcid: "https://orcid.org/0009-0003-9947-3990"
-affiliation: "Offenburg University of Applied Sciences"
+  - family-names: "Möbes"
+    given-names: "Jonas"
+    orcid: "https://orcid.org/0009-0003-9947-3990"
+    affiliation: "Offenburg University of Applied Sciences"
 repository-code: "https://github.com/smoothyy3/XAI-in-Dental-Imaging"
 url: "https://smoothyy3.github.io"
 license: MIT
 keywords:
-- explainable-ai
-- medical-imaging
-- dental-imaging
-- deep-learning
+  - explainable-ai
+  - medical-imaging
+  - dental-imaging
+  - deep-learning
